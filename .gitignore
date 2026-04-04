@@ -3,20 +3,20 @@
 .godot/
 
 # Ignore library files but not the gdextension file
-demo/bin/*
-!demo/bin/android
-demo/bin/android/*
-!demo/bin/android/.gitkeep
-!demo/bin/linux
-demo/bin/linux/*
-!demo/bin/linux/.gitkeep
-!demo/bin/macos
-demo/bin/macos/*
-!demo/bin/macos/.gitkeep
-!demo/bin/windows
-demo/bin/windows/*
-!demo/bin/windows/.gitkeep
-!demo/bin/*.gdextension
+octoperk/bin/*
+!octoperk/bin/android
+octoperk/bin/android/*
+!octoperk/bin/android/.gitkeep
+!octoperk/bin/linux
+octoperk/bin/linux/*
+!octoperk/bin/linux/.gitkeep
+!octoperk/bin/macos
+octoperk/bin/macos/*
+!octoperk/bin/macos/.gitkeep
+!octoperk/bin/windows
+octoperk/bin/windows/*
+!octoperk/bin/windows/.gitkeep
+!octoperk/bin/*.gdextension
 .sconsign*.dblite
 
 # Ignore custom.py
@@ -60,3 +60,5 @@ compile_commands.json
 # Cmake
 cmake-build*
 CMakeUserPresets.json
+CMakePresets.json
+build/

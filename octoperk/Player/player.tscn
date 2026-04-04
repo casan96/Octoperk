@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cus845mgyv5m8"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l8h54"]
+
+[node name="Player" type="Player" unique_id=1417383611]
+shape = SubResource("CapsuleShape3D_l8h54")
+
+[node name="Table" type="Table" parent="." unique_id=1078487411]
